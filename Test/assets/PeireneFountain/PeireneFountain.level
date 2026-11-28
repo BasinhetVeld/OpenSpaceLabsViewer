@@ -328,6 +328,27 @@
         1
       ],
       "id": "entity-5"
+    },
+    {
+      "id": "orbit-center",
+      "type": "orbit-center",
+      "name": "Orbit Center",
+      "position": [
+        -0.8478221893310547,
+        7.39239709527766,
+        0.9287469983100891
+      ],
+      "eulerRotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "meshes": []
     }
   ]
 }
