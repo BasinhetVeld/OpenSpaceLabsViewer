@@ -31,6 +31,20 @@
           3.0513382371189985,
           -9.156984230469449e-15
         ]
+      },
+      "panel": {
+        "title": "Courtyard overview",
+        "pages": [
+          {
+            "title": "Overview",
+            "body": ""
+          },
+          {
+            "title": "Details",
+            "body": ""
+          }
+        ],
+        "audio": null
       }
     },
     {
@@ -52,6 +66,20 @@
           1.5031750459446047,
           -5.6601974444136646e-15
         ]
+      },
+      "panel": {
+        "title": "Aerial overview",
+        "pages": [
+          {
+            "title": "Overview",
+            "body": "Pirene or Peirene (Greek: Πειρήνη) is the name of a fountain or spring in Greek mythology, physically located in Corinth. It was said to be a favored watering-hole of Pegasus, sacred to the Muses. Poets would travel there to drink and receive inspiration."
+          },
+          {
+            "title": "Details",
+            "body": "In the 2nd century AD, the traveler Pausanias describes Pirene as follows:\n\nOn leaving the market-place along the road to Lechaeum you come to a gateway, on which are two gilded chariots, one carrying Phaethon the son of Helius, the other Helius himself. A little farther away from the gateway, on the right as you go in, is a bronze Heracles. After this is the entrance to the water of Peirene. The legend about Peirene is that she was a woman who became a spring because of her tears shed in lamentation for her son Cenchrias, who was unintentionally killed by Artemis. The spring is ornamented with white marble, and there have been made chambers like caves, out of which the water flows into an open-air well. It is pleasant to drink, and they say that the Corinthian bronze, when red-hot, is tempered by this water, since bronze […] the Corinthians have not. Moreover near Peirene are an image and a sacred enclosure of Apollo; in the latter is a painting of the exploit of Odysseus against the suitors.\n\nAnother story says that the fountain was created by the hoof of Pegasus striking the ground. The legend Pausanias cites is far more widespread."
+          }
+        ],
+        "audio": null
       }
     },
     {
@@ -72,6 +100,19 @@
           0.5212818705237625,
           2.636649059515806,
           -1.680349117199748e-15
+        ]
+      },
+      "panel": {
+        "title": "Fountain close-up",
+        "pages": [
+          {
+            "title": "Overview",
+            "body": ""
+          },
+          {
+            "title": "Details",
+            "body": ""
+          }
         ]
       }
     }
@@ -328,6 +369,27 @@
         1
       ],
       "id": "entity-5"
+    },
+    {
+      "id": "orbit-center",
+      "type": "orbit-center",
+      "name": "Orbit Center",
+      "position": [
+        -0.8478221893310547,
+        7.39239709527766,
+        0.9287469983100891
+      ],
+      "eulerRotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "meshes": []
     }
   ]
 }
