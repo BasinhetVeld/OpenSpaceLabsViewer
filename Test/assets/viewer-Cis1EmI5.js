@@ -1,0 +1,1 @@
+import{i as e,n as t,r as n,t as r}from"./project-B7XEVs1A.js";var i=t();await e({canvas:i,levelToolbarLayout:i.parentElement,worldType:`Game`,viewmodeConstructor:n,project:r});
